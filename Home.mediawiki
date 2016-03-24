@@ -1,0 +1,4 @@
+==Welcome to the assembler wiki!==
+Amazing shit!
+=== More amazing shit===
+This is absolut crazy shit!
