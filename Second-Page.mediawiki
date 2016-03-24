@@ -1,2 +1,2 @@
 ==Second Page of this useful wiki==
-No information here. Look on the third page.
+No information here. Look on the third page. Or go [[Home]]
